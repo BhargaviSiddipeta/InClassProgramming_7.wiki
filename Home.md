@@ -25,16 +25,21 @@ This application lets user to save image to the respective firebase account.
 
 
 
+3. Run the following commands at ionic 
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/4.PNG)
 
+
+
+4. Click pictures from the camera plugin.
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/5.PNG)
 
 
 
-
+5. Images are stored in the device
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/1.JPG)
