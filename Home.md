@@ -13,6 +13,10 @@ This application lets user to save image to the respective firebase account.
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/8.PNG)
 
 
+
+3. Register and login using the firebase account.
+
+ 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/7.PNG)
 
 
@@ -25,7 +29,7 @@ This application lets user to save image to the respective firebase account.
 
 
 
-3. Run the following commands at ionic 
+4. Run the following commands at ionic 
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/4.PNG)
@@ -38,11 +42,11 @@ This application lets user to save image to the respective firebase account.
 
 
 
-4. Deploy the application on android/IOS device.
+5. Deploy the application on android/IOS device.
 
 
 
-5.Click pictures from the camera plugin,Images are stored in the device
+6.Click pictures from the camera plugin,Images are stored in the device
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/1.JPG)
