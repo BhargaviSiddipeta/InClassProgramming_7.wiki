@@ -32,14 +32,17 @@ This application lets user to save image to the respective firebase account.
 
 
 
-4. Click pictures from the camera plugin.
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/5.PNG)
 
 
 
-5. Images are stored in the device
+4. Deploy the application on android/IOS device.
+
+
+
+5.Click pictures from the camera plugin,Images are stored in the device
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/1.JPG)
