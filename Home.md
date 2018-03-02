@@ -77,7 +77,9 @@
 
 
 
-
+## Partner's Wiki : Pinnamwar Shruthi
+## Class ID 27
+## wiki https://github.com/shruthipinnamwar/CS5551-ASE-ICP/wiki/ICP7-Firebase-Saving-Image-for-a-user
 
 
 ***
