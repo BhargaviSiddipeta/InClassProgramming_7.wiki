@@ -12,21 +12,51 @@ This application lets user to save image to the respective firebase account.
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/1.JPG)
 
+
+
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/2.JPG)
+
+
+
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/3.JPG)
 
+
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/4.JPG)
+
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/5.JPG)
 
+
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/6.JPG)
+
+
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/7.JPG)
 
+
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/8.JPG)
 
+
+
+
+
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/9.JPG)
+
+
+
+
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_7/blob/master/Documentation/10.JPG)
 
