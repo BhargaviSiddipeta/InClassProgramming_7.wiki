@@ -9,7 +9,7 @@
 ***
 
 # Implementation
-### This application lets user to save image to the respective firebase account.
+### This application lets user to login and save image to the respective firebase account.
 
 ***
 # References : [here](https://www.youtube.com/watch?v=mSi7bNk4ySM) and [here](https://stackoverflow.com/questions/13955813/how-to-store-and-view-images-on-firebase) and [here](https://firebase.google.com/docs/storage/)
